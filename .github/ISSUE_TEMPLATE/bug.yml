@@ -1,0 +1,15 @@
+name: Bug report
+description: Report a wrong check result or a crash
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: Include the command you ran and the output. Do not attach private game assets.
+    validations:
+      required: true
+  - type: input
+    id: node
+    attributes:
+      label: Node.js version

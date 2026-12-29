@@ -1,0 +1,11 @@
+name: Feature request
+description: Suggest a new check or improvement
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What should itch-page-ready check?
+      description: Link itch.io documentation if the check is based on an official requirement.
+    validations:
+      required: true
